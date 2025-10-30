@@ -1,0 +1,106 @@
+/* Archivo: src/index.css (Estilos Globales) */
+
+/* --- Fuentes (Asegúrate de importarlas si son de Google Fonts) --- */
+@import url('https://fonts.googleapis.com/css2?family=Lilita+One&family=Roboto:wght@400;700&display=swap');
+
+body {
+  margin: 0; /* Quita márgenes por defecto */
+  padding: 0;
+  font-family: 'Roboto', sans-serif; /* Fuente base para TODO el texto */
+  background-color: #fefefe; /* Fondo blanco casi puro */
+  color: #000000; /* Texto negro puro */
+  line-height: 1.6; /* Mejora la legibilidad */
+}
+
+/* --- Títulos (Usando Lilita One y el color menta) --- */
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Lilita One', sans-serif;
+  color: rgb(142, 222, 196); /* Tu color verde menta */
+  margin-top: 1.5em; /* Espacio antes del título */
+  margin-bottom: 0.8em;
+}
+
+h1 { font-size: 2.5em; }
+h2 { font-size: 2em; }
+h3 { font-size: 1.6em; }
+
+/* --- Párrafos y Texto General --- */
+p {
+  font-size: 1em;
+  margin-bottom: 1em;
+}
+
+/* --- Enlaces (Quitar subrayado por defecto) --- */
+a {
+  text-decoration: none;
+  color: #007bff; /* Azul estándar para enlaces, puedes cambiarlo */
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* --- Botones Base (Estilo general) --- */
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-family: 'Roboto', sans-serif;
+  font-size: 1em;
+  transition: background-color 0.2s ease; /* Efecto suave al pasar el mouse */
+}
+
+/* --- Tablas (Estilo base) --- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 12px; /* Más espacio */
+  text-align: left;
+}
+
+th {
+  background-color: #f2f2f2; /* Fondo gris claro para encabezados */
+  font-weight: bold;
+}
+
+/* --- Formularios (Estilo base para inputs) --- */
+input[type="text"],
+input[type="date"],
+input[type="number"],
+textarea,
+select {
+  width: 100%;
+  padding: 12px; /* Más padding */
+  margin-top: 6px;
+  margin-bottom: 16px; /* Más espacio debajo */
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box; /* Asegura que el padding no desborde */
+  font-family: 'Roboto', sans-serif;
+  font-size: 1em;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical; /* Permite redimensionar verticalmente */
+}
+
+label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+/* --- Contenedor Principal (Para centrar contenido) --- */
+.container {
+  max-width: 1100px; /* Ancho máximo del contenido */
+  margin: 20px auto; /* Centra el contenedor */
+  padding: 0 20px; /* Espacio a los lados */
+}
+

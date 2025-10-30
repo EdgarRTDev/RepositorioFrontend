@@ -1,0 +1,52 @@
+/* Archivo: src/components/Navbar.css */
+
+.navbar {
+  background-color: rgb(142, 182, 170); /* Tu verde oscuro/grisáceo para el fondo */
+  padding: 15px 30px; /* Más padding */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.navbar-logo {
+  color: rgb(232, 238, 236); /* Verde menta para el logo/título */
+  font-family: 'Lilita One', sans-serif; /* Fuente del título */
+  font-size: 1.8em;
+  text-decoration: none;
+}
+
+.navbar-menu {
+  list-style: none;
+  display: flex;
+  margin: 0;
+  padding: 0;
+}
+
+.navbar-item {
+  margin-left: 25px; /* Más espacio entre enlaces */
+}
+
+.navbar-link {
+  color: #fefefe; /* Texto blanco para los enlaces */
+  text-decoration: none;
+  font-size: 1.1em;
+  padding: 5px 0;
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.navbar-link:hover {
+  color: rgb(142, 222, 196); /* Verde menta al pasar el mouse */
+  text-decoration: none; /* Quitamos subrayado del hover global */
+}
+
+/* (Opcional) Estilo para el botón de salir */
+.navbar-logout {
+  color: #fefefe;
+  cursor: pointer; /* Indica que es clickeable */
+  font-size: 1em;
+}
+.navbar-logout:hover{
+    color: rgb(142, 222, 196);
+}
